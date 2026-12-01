@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=CrabWorld
+comment1.params=
+comment1.target=CrabWorld()
+comment2.params=
+comment2.target=void\ prepararMundo()
+comment3.params=
+comment3.target=void\ sumarPuntoCangrejo()
+comment4.params=
+comment4.target=void\ sumarPuntoLangosta()
+comment5.params=
+comment5.target=void\ actualizarMarcador()
+comment6.params=
+comment6.target=void\ comprobarSiQuedanGusanos()
+comment7.params=mensaje
+comment7.target=void\ finalizarPartida(java.lang.String)
+numComments=8
