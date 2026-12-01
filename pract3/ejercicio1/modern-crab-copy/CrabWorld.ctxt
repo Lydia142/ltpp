@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=CrabWorld
+comment1.params=
+comment1.target=CrabWorld()
+comment2.params=
+comment2.target=void\ prepararMundo()
+comment3.params=
+comment3.target=void\ act()
+comment4.params=segundosExtra
+comment4.target=void\ anadirTiempo(int)
+comment5.params=mensaje
+comment5.target=void\ finJuego(java.lang.String)
+numComments=6
